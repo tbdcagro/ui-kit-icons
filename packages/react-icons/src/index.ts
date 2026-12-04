@@ -3969,6 +3969,7 @@ export * from './components/UIRubberStamp';
 export * from './components/UIRuler2Off';
 export * from './components/UIRuler2';
 export * from './components/UIRuler3';
+export * from './components/UIRulerMeasure2';
 export * from './components/UIRulerMeasure';
 export * from './components/UIRulerOff';
 export * from './components/UIRuler';

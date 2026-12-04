@@ -3971,6 +3971,7 @@ export { default as UIRuler2 } from './components/UIRuler2.vue';
 export { default as UIRuler2Off } from './components/UIRuler2Off.vue';
 export { default as UIRuler3 } from './components/UIRuler3.vue';
 export { default as UIRulerMeasure } from './components/UIRulerMeasure.vue';
+export { default as UIRulerMeasure2 } from './components/UIRulerMeasure2.vue';
 export { default as UIRulerOff } from './components/UIRulerOff.vue';
 export { default as UIRun } from './components/UIRun.vue';
 export { default as UIRvTruck } from './components/UIRvTruck.vue';
