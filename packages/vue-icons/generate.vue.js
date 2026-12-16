@@ -76,7 +76,7 @@ function sanitizeSvg(svg) {
 
 			const sanitizedSvg = sanitizeSvg(svgAsString).replace(
 				/<svg([^>]*)>/,
-				'<svg :class="className"$1>',
+				'<svg :class="className" @click="$emit(\'click\', $event)"$1>',
 			);
 
 			const vueComponent = template

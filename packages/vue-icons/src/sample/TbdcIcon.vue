@@ -12,6 +12,13 @@ const props = defineProps<{
   clickable?: boolean;
 }>();
 
+// Declarado para que `@click` entre no tipo do componente. O template gerado
+// repassa o clique do <svg> via $emit, mantendo o mesmo comportamento de antes
+// (o listener caía como atributo nativo no <svg>).
+defineEmits<{
+  click: [event: MouseEvent];
+}>();
+
 const className = computed(() => [
   "ui-kit-icon",
   props.size,

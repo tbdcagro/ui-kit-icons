@@ -30,14 +30,12 @@
     "./vue/css/*": "./packages/vue-icons/dist/css/*",
     "./vue/scss/*": "./packages/vue-icons/dist/scss/*",
     "./vue": {
-      "import": "./packages/vue-icons/dist/index.js",
-      "types": "./packages/vue-icons/dist/index.d.ts"
+      "types": "./packages/vue-icons/dist/index.d.ts",
+      "import": "./packages/vue-icons/dist/index.js"
     },
     "./vue/*": {
-      "import": {
-        "default": "./packages/vue-icons/dist/components/*.js",
-        "types": "./packages/vue-icons/dist/index.d.ts"
-      }
+      "types": "./packages/vue-icons/dist/components/*.d.ts",
+      "import": "./packages/vue-icons/dist/components/*.js"
     },
     "./react": {
       "import": "./packages/react-icons/dist/index.mjs",

@@ -32,6 +32,22 @@ async function run() {
 		await fs.writeFile(indexDtsPath, content, 'utf-8');
 		console.log('✅ index.d.ts gerado com tipos e exports');
 
+		// Um .d.ts por componente, com export default, para o subpath
+		// `@tbdcagro/ui-kit-icons/vue/<Nome>` (usado pelo unplugin-vue-components).
+		const componentsDistDir = path.join(distDir, 'components');
+		await fs.mkdir(componentsDistDir, { recursive: true });
+		await Promise.all(
+			vueFiles.map((file) => {
+				const name = path.basename(file, '.vue');
+				return fs.writeFile(
+					path.join(componentsDistDir, `${name}.d.ts`),
+					`export { ${name} as default } from '../index.js';\n`,
+					'utf-8',
+				);
+			}),
+		);
+		console.log('✅ .d.ts por componente gerados em dist/components');
+
 		const typesDir = path.join(tempDir, 'types');
 		const typesFiles = await fs.readdir(typesDir);
 
