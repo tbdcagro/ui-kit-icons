@@ -2203,6 +2203,7 @@ export * from './components/UIFenceOff';
 export * from './components/UIFence';
 export * from './components/UIFertilizer';
 export * from './components/UIFidgetSpinner';
+export * from './components/UIFieldDeploymentOutline';
 export * from './components/UIFile3d';
 export * from './components/UIFileAlert';
 export * from './components/UIFileAnalytics';
